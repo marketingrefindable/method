@@ -1,0 +1,6 @@
+# Never commit HubSpot credentials or raw CRM extracts (contain contact PII)
+*.hstoken
+.hshdr
+raw/
+*-raw.json
+*-raw.ndjson
